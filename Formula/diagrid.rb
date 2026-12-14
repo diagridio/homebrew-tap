@@ -3,35 +3,35 @@
 class Diagrid < Formula
   desc "Command-line interface for Diagrid Catalyst and Conductor"
   homepage "https://www.diagrid.io"
-  version "1.152.0"
+  version "2.0.0"
 
   bottle do
-    root_url "https://github.com/diagridio/homebrew-tap/releases/download/v1.152.0"
-    sha256 cellar: :any_skip_relocation, arm64_sonoma: "12456d85fd8956dc94add00d2d8c39680177e156069fcc12b5b82084dd5bfae7"
-    sha256 cellar: :any_skip_relocation, sonoma: "041a7347f6ce111a2651c9f00ccf42f8050d7d16ca7c07175c3b92bc0c850216"
-    sha256 cellar: :any_skip_relocation, arm64_linux: "baaf3434406929f58179093ba887815035781eb9cf9ab95e6dfaacf0db640319"
-    sha256 cellar: :any_skip_relocation, x86_64_linux: "9590bee0f19f057e66fdf112d807795da6621d0159aca36b27ed566e13104e6b"
+    root_url "https://github.com/diagridio/homebrew-tap/releases/download/v2.0.0"
+    sha256 cellar: :any_skip_relocation, arm64_sonoma: "8523529540c866d51ed829a534fab5728b01e8bb422f2d8c5159356935c6607d"
+    sha256 cellar: :any_skip_relocation, sonoma: "9e84053dcf1c495dcdac3a238fa0f8b616d8b460a4e96c6edb0581ed1a087d36"
+    sha256 cellar: :any_skip_relocation, arm64_linux: "7f6b872e01422bf9c4fcb5a6032b398a4c6ada6b2825b7a1a5949893facb9d2a"
+    sha256 cellar: :any_skip_relocation, x86_64_linux: "8cb076df2a31b0fb189db6133297ede12611c0d3e42b32dcd5ea7184c8347348"
   end
 
   on_macos do
     on_arm do
-      url "https://downloads.diagrid.io/cli/v1.152.0/diagrid/diagrid_darwin_arm64/diagrid_darwin_arm64.tar.gz"
-      sha256 "9af89a21cef1d69c4f5a10d05be594da5d6a2af70cd67a2519c838bf248a4fa7"
+      url "https://downloads.diagrid.io/cli/v2.0.0/diagrid/diagrid_darwin_arm64/diagrid_darwin_arm64.tar.gz"
+      sha256 "a9a251e8d7c198e66f66e07f7082fdf107ef1123c5cfacb8548981521666d2e2"
     end
     on_intel do
-      url "https://downloads.diagrid.io/cli/v1.152.0/diagrid/diagrid_darwin_amd64/diagrid_darwin_amd64.tar.gz"
-      sha256 "22151b4b25c3414b927c6d27cd8fcc920883a515717fd8cde4d3d94ece1966dc"
+      url "https://downloads.diagrid.io/cli/v2.0.0/diagrid/diagrid_darwin_amd64/diagrid_darwin_amd64.tar.gz"
+      sha256 "b32133fc2013b29e8f393e6b505d8a45547c68a4eb9f7c05ad87f1b7373ab0e4"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://downloads.diagrid.io/cli/v1.152.0/diagrid/diagrid_linux_arm64/diagrid_linux_arm64.tar.gz"
-      sha256 "134b59aeb286c086e5f20a405c906726a1f2ed144cc383bc546e2e87e356b4bb"
+      url "https://downloads.diagrid.io/cli/v2.0.0/diagrid/diagrid_linux_arm64/diagrid_linux_arm64.tar.gz"
+      sha256 "e6d8275e1f32f014093143845a40b4bd080d1db6e7911fe5693138aa123e36fc"
     end
     on_intel do
-      url "https://downloads.diagrid.io/cli/v1.152.0/diagrid/diagrid_linux_amd64/diagrid_linux_amd64.tar.gz"
-      sha256 "69955be831bb14bae3a7505894d93c68d4dac83ef1da868d47ca73b21f354e0e"
+      url "https://downloads.diagrid.io/cli/v2.0.0/diagrid/diagrid_linux_amd64/diagrid_linux_amd64.tar.gz"
+      sha256 "1188c48edeeb04cadf1e643a543ee385a3bbb5fe60e55e640ae87fbe9cfca3fb"
     end
   end
 
